@@ -14,9 +14,9 @@ function block_exacomp_load_service($serviceshortname) {
     }
 
     // Get an existing token or create a new one.
-    $token = external_generate_token_for_current_user($service);
+    $token = \core_external\util::generate_token_for_current_user($service);
     //$privatetoken = $token->privatetoken;
-    external_log_token_request($token);
+    \core_external\util::log_token_request($token);
 
     return $token->token;
 }
