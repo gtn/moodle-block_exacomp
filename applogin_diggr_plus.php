@@ -41,10 +41,10 @@ function block_exacomp_load_service($serviceshortname) {
             // hack: allow exa-services also for admins, so admins also can login (mainly used by andreas, and in local dev!)
             $orig_siteadmins = $CFG->siteadmins;
             $CFG->siteadmins = '';
-            $token = external_generate_token_for_current_user($service);
+            $token = \core_external\util::generate_token_for_current_user($service);
             $CFG->siteadmins = $orig_siteadmins;
         } else {
-            $token = external_generate_token_for_current_user($service);
+            $token = \core_external\util::generate_token_for_current_user($service);
         }
     } else {
         throw new moodle_exception('diggrapp_cannotcreatetoken', 'block_exacomp');
@@ -52,7 +52,7 @@ function block_exacomp_load_service($serviceshortname) {
 
 
     //$privatetoken = $token->privatetoken;
-    external_log_token_request($token);
+    \core_external\util::log_token_request($token);
 
     return $token->token;
 }
