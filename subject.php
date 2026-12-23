@@ -116,7 +116,8 @@ class block_exacomp_local_item_form extends moodleform {
             $mform->setType('topicTitle', PARAM_TEXT);
             $mform->addRule('topicTitle', block_exacomp_get_string("titlenotemtpy"), 'required', null, 'client');
 
-            $mform->addElement('text', 'numb', block_exacomp_trans('de:Nummer'), 'maxlength="4" size="4"');
+            //$mform->addElement('text', 'numb', block_exacomp_trans('de:Nummer'), 'maxlength="4" size="4"');
+            $mform->addElement('text', 'numb', block_exacomp_get_string('numb'), 'maxlength="4" size="4"');
             $mform->setType('numb', PARAM_INT);
             $mform->addElement('html', '<br/>');
 

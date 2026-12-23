@@ -150,7 +150,7 @@ $extra = '<input type="hidden" name="action" value="search"/>';
 
         .filter-title {
             display: inline-block;
-            width: 140px;
+            width: 150px;
         }
     </style>
     <script>
