@@ -718,7 +718,7 @@ Ein anderer Begriff für Niveaustufen ist Taxonomien - z.B. kann die Bloomsche T
         'Edit verboses',
     ],
     'settings_assessment_SelfEval_verboses_validate_error_long' => [
-        'Langformat: bis zu {$a->maxEntries} Einträge, Trennzeichen Strichpunkt, max {$a->maxLong} Zeichen je Entrag ({$a->maxShort} zum Kurzformat)',
+        'Langformat: bis zu {$a->maxEntries} Einträge, Trennzeichen Strichpunkt, max {$a->maxLong} Zeichen je Eintrag ({$a->maxShort} zum Kurzformat)',
         'Long titles: up to {$a->maxEntries} entries, delimiter ";", maximum {$a->maxLong} characters per entry ({$a->maxShort} for short form)',
     ],/*
     'settings_assessment_SelfEval_verboses_validate_error_short' => [
